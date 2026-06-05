@@ -1,0 +1,186 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eef3fa;
+}
+
+header{
+    background:#003d99;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+button{
+    background:white;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    
+}
+
+.banner{
+    text-align:center;
+    color:white;
+    padding:60px 20px;
+    background:linear-gradient(#1d67c7,#2d8ae0);
+}
+
+.banner h1{
+    font-size:55px;
+}
+
+.banner p{
+    margin-top:10px;
+    font-size:22px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.card{
+    width:250px;
+    padding:20px;
+    border-radius:15px;
+    color:white;
+}
+
+.azul{
+    background:#004aad;
+}
+
+.verde{
+    background:#1e9b46;
+}
+
+.amarelo{
+    background:#f0a500;
+}
+
+.card p{
+    font-size:28px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.graficos{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:50px;
+}
+
+.grafico-box{
+    background:white;
+    width:500px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.grafico-box h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.barra{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:15px 0;
+}
+
+.barra span{
+    width:90px;
+}
+
+.barra div{
+    height:25px;
+    background:#0057c2;
+    border-radius:5px;
+}
+
+.descobertas{
+    padding:40px;
+}
+
+.descobertas h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.colunas{
+    display:flex;
+    justify-content:center;
+    gap:100px;
+    flex-wrap:wrap;
+}
+
+.coluna p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.qualidade{
+    text-align:center;
+    padding:50px;
+}
+
+.fluxo,
+.impactos{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.fluxo div,
+.impactos div{
+    background:white;
+    padding:15px 20px;
+    border-radius:12px;
+}
+
+.recomendacoes{
+    padding:50px;
+    text-align:center;
+}
+
+.recomendacoes ul{
+    list-style:none;
+}
+
+.recomendacoes li{
+    margin:15px;
+    font-size:18px;
+}
+
+footer{
+    background:#003d99;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
